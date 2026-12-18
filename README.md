@@ -10,6 +10,38 @@
 
 **[🌐 https://brianlukonsolo.github.io/botis-showcase/](https://brianlukonsolo.github.io/botis-showcase/)**
 
+<!-- project-demo:start -->
+## 🎬 30-second recorded demo
+
+
+<!-- source-stats:start -->
+📏 **274,293 source lines of code** · **Languages:** Python, JavaScript, CSS, Lua, YAML, HTML, Dockerfile, Shell.
+
+<details>
+<summary>Exact source lines by language</summary>
+
+| Language | Source lines |
+| --- | ---: |
+| Python | 225,459 |
+| JavaScript | 34,068 |
+| CSS | 9,876 |
+| Lua | 2,144 |
+| YAML | 1,563 |
+| HTML | 866 |
+| Dockerfile | 173 |
+| Shell | 144 |
+| **Total** | **274,293** |
+
+</details>
+
+<sub>First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data Counted 18 Dec 2026.</sub>
+<!-- source-stats:end -->
+
+<p align="center"><img src="docs/site/demo.gif" width="840" alt="BOTIS — 30-second recorded demonstration"></p>
+
+BOTIS-powered workflow inside Legal Contract Highlighter: human approval and final result. Recorded integration footage with a fictional demo document.
+<!-- project-demo:end -->
+
 ## 🐝 Run an AI organization. Keep authority human.
 
 **Business Orchestration Through Intelligent Specialists.** BOTIS brings persistent agents, organizational structure, shared knowledge and governed tools into one operator workspace. Define the team, coordinate specialist work and control what each agent may do.
@@ -21,11 +53,6 @@
 - 🛡️ Grant or deny capabilities across organizations, departments, positions and individual agents.
 - 📚 Work with provenance-aware knowledge, scoped files, spreadsheets and versioned artifacts.
 
-## 🎞️ Showcase preview
-
-![Recorded scroll through the BOTIS product public showcase](docs/site/preview.gif)
-
-*A recording of the public showcase, not the running private application. The Boardroom panel is an illustrative interface concept with synthetic content.*
 
 ## 🚧 Development scope
 

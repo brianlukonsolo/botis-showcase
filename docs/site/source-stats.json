@@ -1,0 +1,40 @@
+{
+  "displayname": "BOTIS",
+  "total_code_lines": 274293,
+  "languages": [
+    {
+      "language": "Python",
+      "lines": 225459
+    },
+    {
+      "language": "JavaScript",
+      "lines": 34068
+    },
+    {
+      "language": "CSS",
+      "lines": 9876
+    },
+    {
+      "language": "Lua",
+      "lines": 2144
+    },
+    {
+      "language": "YAML",
+      "lines": 1563
+    },
+    {
+      "language": "HTML",
+      "lines": 866
+    },
+    {
+      "language": "Dockerfile",
+      "lines": 173
+    },
+    {
+      "language": "Shell",
+      "lines": 144
+    }
+  ],
+  "as_of": "2026-12-18",
+  "method_label": "First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data"
+}

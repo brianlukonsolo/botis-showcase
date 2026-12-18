@@ -7,3 +7,24 @@
 .skip-link{position:fixed;left:12px;top:-100px;padding:12px 18px;z-index:99;background:var(--card,#fff);color:var(--text,#17212a);border:2px solid var(--accent,#85611e)}.skip-link:focus{top:12px}.lch .shot img{top:0;transform:translateY(-28%)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:800px){.header{height:auto;min-height:74px;flex-wrap:wrap;gap:10px;padding:14px 0}.header nav{flex-wrap:wrap}.hero{gap:24px}.body-grid{gap:22px}.capabilities,.results{grid-template-columns:1fr}.capability p,.skills table{font-size:12px;line-height:1.65}.caption,.hero-caption,.skills .note{font-size:11px}.section-title{flex-wrap:wrap}.concept-screen{grid-template-columns:74px 1fr}.concept-nav{padding:10px}.concept-main{padding:10px}.concept-cards{grid-template-columns:1fr}.concept-cards article:nth-child(n+2){display:none}.concept-head{flex-wrap:wrap;gap:6px}.footer{flex-wrap:wrap;gap:12px;font-size:10px}.summary-strip{grid-template-columns:1fr;gap:12px}.summary-strip div{border-right:0;padding:0}.lead{font-size:15px}.skills td:first-child{width:36%}h1,.botis h1,.tank h1{font-size:42px}.hero-actions{flex-wrap:wrap}}
+
+/* Gallery identity: warm charcoal and the original gold BOTIS emblem. */
+.botis{--accent:#e3c174;--on-accent:#14120d;--muted:#bab5aa;--line:#49463d;--panel:#1b1d1c;--card:#121619;--text:#f1e6cb;background:#080b11;color:var(--text)}
+.botis .header{border-color:var(--line)}
+.botis .logo-icon{background:#28241b;color:var(--accent);border-color:#967d4e}
+.botis .hero-art{background:radial-gradient(ellipse at 50% 100%,#342d1e,transparent 72%),#080b11}
+.botis .hero-art .art-label,.botis .hero-art::after{color:#c7b88e}
+.botis .button.secondary{color:var(--text);border-color:#84785f}
+.botis .concept-screen{color:#c7bdab}
+.botis .concept-nav{background:#0d1114;border-color:#49463d}
+.botis .concept-nav strong{color:var(--text)}
+.botis .concept-nav span{color:#c7bdab}
+.botis .concept-main{background:#1c201f}
+.botis .concept-head{color:var(--text)}
+.botis .concept-head em{border-color:#9c8558;color:#ecd59b}
+.botis .concept-cards article{border-color:#66604e;background:#131817}
+.botis .concept-cards small{color:#e3c174}
+.botis .concept-cards h4{color:var(--text)}
+.botis .concept-cards p{color:#c7bdab}
+.botis .concept-review{border-color:#a58c57;background:#2a251b;color:#f1d79c}
+.botis a:focus-visible{outline-color:var(--accent)}
